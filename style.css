@@ -1,0 +1,266 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #e8eee5;
+    color: #26352d;
+}
+
+/* NAVIGATION */
+header {
+    background: #344e41;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+}
+
+.logo span {
+    color: #b5c9a8;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar ul li a:hover {
+    color: #c5d7b8;
+}
+
+/* HOME SECTION */
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    padding: 60px 10%;
+}
+
+.profile img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 7px solid #a3b899;
+    box-shadow: 0 5px 20px #80917d;
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h3 {
+    font-size: 20px;
+    color: #617b64;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.home-content h1 span {
+    color: #56765d;
+}
+
+.home-content h2 {
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: #56765d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #344e41;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 35px;
+    color: #344e41;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+}
+
+/* PERSONAL INFORMATION */
+.personal-info {
+    margin: 40px auto 0;
+    max-width: 650px;
+    background: #d5e1d0;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.personal-info h2 {
+    margin-bottom: 20px;
+    color: #344e41;
+}
+
+.personal-info p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* SKILLS */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: #d5e1d0;
+    padding: 35px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    background: #c5d7bf;
+}
+
+.skill-card h2 {
+    color: #344e41;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    line-height: 1.7;
+}
+
+/* EDUCATION AND WORK */
+.education-box {
+    background: #d5e1d0;
+    padding: 35px;
+    border-radius: 15px;
+    margin: 25px auto;
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+.education-box h2 {
+    color: #56765d;
+    margin-bottom: 15px;
+}
+
+.education-box h3 {
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+    background: #d5e1d0;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.contact-content h2 {
+    margin-bottom: 20px;
+}
+
+.contact-content p {
+    line-height: 1.8;
+}
+
+.email {
+    margin: 20px 0;
+    font-weight: bold;
+    color: #56765d;
+}
+
+/* FOOTER */
+footer {
+    background: #344e41;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile img {
+        width: 230px;
+        height: 270px;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
